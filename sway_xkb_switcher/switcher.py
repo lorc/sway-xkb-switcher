@@ -178,7 +178,7 @@ def main():
 
 def _start(default_lang):
     try:
-        asyncio.get_event_loop().run_until_complete(_entrypoint(default_lang))
+        asyncio.new_event_loop().run_until_complete(_entrypoint(default_lang))
     except KeyboardInterrupt:
         logging.debug("shutdown")
 
