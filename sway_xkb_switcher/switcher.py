@@ -14,7 +14,7 @@ from i3ipc.events import WindowEvent
 __version__ = "0.3.0"
 
 class State:
-    def __init__(self, conn: Connection, default_lang: str):                                                                                                   
+    def __init__(self, conn: Connection, default_lang: str):
         self._last_id = -1
         self._lang_state = {}
         self._connection = conn
@@ -26,7 +26,7 @@ class State:
 
         if self._last_id == current_id:
             return
-        
+
         current_lang = await self._get_lang()
 
         if self._last_id > 0:
